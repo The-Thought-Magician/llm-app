@@ -162,4 +162,4 @@ cython_debug/
 pw-env/
 
 # llm debug
-examples/ui/data/*
+examples/ui/data/*.env
